@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Terms of Use — Resonali</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --amethyst: #9B8EC4;
+    --periwinkle: #2D2F8F;
+    --teal: #4ABFBF;
+    --deep: #1E1F6B;
+    --bg: #F8F7FF;
+    --surface: #ffffff;
+    --text: #2a2a3d;
+    --muted: #6b6b85;
+    --border: #e4e1f4;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    font-size: 15px;
+  }
+
+  header {
+    background: var(--periwinkle);
+    padding: 28px 40px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  header a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .wordmark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: white;
+    letter-spacing: 4px;
+  }
+
+  .tagline {
+    font-size: 11px;
+    color: var(--amethyst);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  .hero {
+    background: linear-gradient(135deg, #3d3fa8 0%, var(--periwinkle) 50%, #1E1F6B 100%);
+    padding: 60px 40px 50px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -40px; left: -40px;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    background: rgba(74, 191, 191, 0.1);
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; right: -30px;
+    width: 250px; height: 250px;
+    border-radius: 50%;
+    background: rgba(155, 142, 196, 0.08);
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: white;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero p {
+    color: rgba(255,255,255,0.7);
+    font-size: 13px;
+    letter-spacing: 1px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .accent-line {
+    width: 60px;
+    height: 2px;
+    background: var(--teal);
+    margin: 16px auto;
+    position: relative;
+    z-index: 1;
+  }
+
+  main {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 60px 40px 80px;
+  }
+
+  .intro-box {
+    background: white;
+    border-left: 3px solid var(--teal);
+    border-radius: 0 10px 10px 0;
+    padding: 20px 24px;
+    margin-bottom: 48px;
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.8;
+  }
+
+  section {
+    margin-bottom: 44px;
+  }
+
+  h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--periwinkle);
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2 .icon {
+    width: 8px;
+    height: 8px;
+    background: var(--teal);
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  p {
+    color: var(--text);
+    margin-bottom: 14px;
+    font-weight: 300;
+  }
+
+  p:last-child { margin-bottom: 0; }
+
+  .highlight {
+    background: #f0eef8;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 16px 0;
+    font-size: 14px;
+    color: var(--periwinkle);
+    font-weight: 400;
+    line-height: 1.8;
+  }
+
+  .warning-box {
+    background: #fdf6ee;
+    border-left: 3px solid var(--amethyst);
+    border-radius: 0 8px 8px 0;
+    padding: 16px 20px;
+    margin: 16px 0;
+    font-size: 14px;
+    color: var(--text);
+    line-height: 1.8;
+  }
+
+  .contact-box {
+    background: var(--periwinkle);
+    color: white;
+    border-radius: 12px;
+    padding: 28px 32px;
+    margin-top: 48px;
+    text-align: center;
+  }
+
+  .contact-box h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+  }
+
+  .contact-box p {
+    color: rgba(255,255,255,0.75);
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+
+  .contact-box a {
+    color: var(--teal);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+  }
+
+  footer {
+    background: var(--deep);
+    padding: 28px 40px;
+    text-align: center;
+  }
+
+  footer p {
+    color: rgba(255,255,255,0.4);
+    font-size: 12px;
+    margin-bottom: 6px;
+  }
+
+  footer a {
+    color: var(--amethyst);
+    text-decoration: none;
+    font-size: 12px;
+    margin: 0 10px;
+  }
+
+  @media (max-width: 600px) {
+    header { padding: 20px 24px; }
+    .hero { padding: 44px 24px 40px; }
+    .hero h1 { font-size: 32px; }
+    main { padding: 40px 24px 60px; }
+    footer { padding: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a href="https://resonali.com">
+    <div>
+      <div class="wordmark">RESONALI</div>
+      <div class="tagline">Clinical Voice Analysis</div>
+    </div>
+  </a>
+</header>
+
+<div class="hero">
+  <h1>Terms of Use</h1>
+  <div class="accent-line"></div>
+  <p>Effective Date: May 2026 &nbsp;·&nbsp; Last Updated: May 2026</p>
+</div>
+
+<main>
+
+  <div class="intro-box">
+    These Terms of Use govern your access to and use of Resonali, a clinical voice analysis application. By using Resonali, you agree to these terms in full. If you do not agree, do not use this application.
+  </div>
+
+  <section>
+    <h2><span class="icon"></span>1. Intended Users</h2>
+    <p>Resonali is designed exclusively for licensed speech-language pathologists, graduate student clinicians practicing under appropriate clinical supervision, and other qualified healthcare professionals authorized to collect, review, and interpret clinical voice data.</p>
+    <p>Resonali is not intended for use by patients, caregivers, consumers, or the general public. By using this application, you affirm that you are a qualified healthcare professional using Resonali within your professional scope of practice, training, licensure, and competence.</p>
+  </section>
+
+  <section>
+    <h2><span class="icon"></span>2. Nature of the Application</h2>
+    <p>Resonali is a clinical support tool intended solely to support clinical assessment, documentation, education, and workflow efficiency.</p>
+    <div class="warning-box">
+      Resonali is not intended to independently diagnose, treat, cure, monitor, screen for, or prevent any disease, disorder, medical condition, or voice pathology. Resonali does not replace professional clinical judgment, comprehensive clinical evaluation, instrumental assessment, physician evaluation, or any required medical referral.
+    </div>
+    <p>All outputs — including measurements, calculations, flags, summaries, and generated reports — are for clinician review only. No output constitutes a clinical diagnosis or medical recommendation.</p>
+  </section>
+
+  <section>
+    <h2><span class="icon"></span>3. Accuracy & Measurement Variability</h2>
+    <p>Acoustic, aerodynamic, and related voice measurements are inherently variable. Results may be affected by recording environment, microphone type and placement, device hardware, operating system, signal quality, background noise, vocal effort, task adherence, individual physiologic variability, software processing, and other external factors.</p>
+    <p>No warranty or guarantee is made regarding the absolute accuracy, completeness, reliability, reproducibility, validity, clinical significance, diagnostic value, or applicability of any measurement, output, interpretation, reference range, flag, summary, or generated result.</p>
+  </section>
+
+  <section>
+    <h2><span class="icon"></span>4. Clinician Responsibility</h2>
+    <p>You accept full professional responsibility for independently reviewing, verifying, interpreting, and applying all Resonali outputs within the context of a comprehensive clinical assessment and applicable professional standards.</p>
+    <div class="highlight">
+      You are solely responsible for all clinical decisions, recommendations, referrals, documentation, billing or coding decisions, patient counseling, treatment planning, and patient care actions resulting from or informed by use of Resonali.
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="icon"></span>5. Privacy & Data Handling</h2>
+    <p>You agree not to upload, enter, record, transmit, store, or process personally identifiable information or protected health information through Resonali unless appropriate privacy, security, consent, institutional, legal, and HIPAA-compliant safeguards are in place, including a Business Associate Agreement where required.</p>
+    <p>You are responsible for obtaining all required permissions, consents, authorizations, and institutional approvals before recording, uploading, analyzing, storing, exporting, or sharing any voice sample, audio file, clinical data, or report.</p>
+    <p>For full details, see our <a href="/privacy" style="color: var(--periwinkle); font-weight: 500;">Privacy Policy</a>.</p>
+  </section>
+
+  <section>
+    <h2><span class="icon"></span>6. Limitation of Liability</h2>
+    <p>To the fullest extent permitted by applicable law, Resonali and its owners, developers, affiliates, contractors, vendors, and representatives shall not be liable for any direct, indirect, incidental, consequential, special, exemplary, punitive, clinical, professional, financial, regulatory, or business damages arising from or related to:</p>
+    <p>Use of this application; reliance on generated outputs; measurement inaccuracies; documentation decisions; clinical decisions; or patient outcomes.</p>
+    <p>You assume full risk associated with clinical use, interpretation, and application of information generated by Resonali.</p>
+  </section>
+
+  <section>
+    <h2><span class="icon"></span>7. No Warranties</h2>
+    <p>Resonali is provided "as is" and "as available" without warranty of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, accuracy, reliability, or non-infringement.</p>
+  </section>
+
+  <section>
+    <h2><span class="icon"></span>8. Changes to These Terms</h2>
+    <p>These Terms of Use may be updated from time to time. Updates will be reflected by a revised effective date at the top of this page. Continued use of Resonali following any update constitutes acceptance of the revised terms.</p>
+  </section>
+
+  <section>
+    <h2><span class="icon"></span>9. Governing Law</h2>
+    <p>These Terms of Use are governed by the laws of the State of Florida, without regard to its conflict of law provisions. Any disputes shall be resolved in the courts of the State of Florida.</p>
+  </section>
+
+  <div class="contact-box">
+    <h3>Questions or Concerns?</h3>
+    <p>For questions about these terms, feedback, or support:</p>
+    <a href="mailto:support@resonali.com">support@resonali.com</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 Resonali. All rights reserved. For clinician use only. Not for patient use.</p>
+  <div style="margin-top: 10px;">
+    <a href="/privacy">Privacy Policy</a>
+    <a href="/terms">Terms of Use</a>
+  </div>
+</footer>
+
+</body>
+</html>
